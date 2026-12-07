@@ -4,7 +4,7 @@ A financial institution reviews suspicious transactions mostly by hand. As volum
 
 **Goal:** build a model that flags fraudulent transactions, use it to classify the transactions from January 2026, and present the results.
 
-## Result in one paragraph
+## Result
 
 A gradient-boosted tree model (HistGradientBoosting) **catches about 7 in 10 frauds while blocking fewer than 2% of good customers**. One cutoff can't catch nearly every fraud without blocking a lot of good customers. So I recommend a **three-zone policy**:
 
