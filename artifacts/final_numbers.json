@@ -1,0 +1,22 @@
+{
+  "T_HIGH": 0.7291261861531679,
+  "T_LOW": 0.3333333333333333,
+  "per_day": 0.0136986301369863,
+  "fraud_day": 56.13698630136986,
+  "test_pr_auc": {
+    "LR \u00b7 all columns": 0.5022,
+    "LR \u00b7 6 signals": 0.2068,
+    "MLP (16 units)": 0.6865,
+    "Decision tree": 0.6478,
+    "Random forest": 0.6742,
+    "HistGB": 0.6898
+  },
+  "val_pr_auc": {
+    "LR \u00b7 all columns": 0.5137,
+    "LR \u00b7 6 signals": 0.2101,
+    "MLP (16 units)": 0.6819,
+    "Decision tree": 0.6504,
+    "Random forest": 0.6771,
+    "HistGB": 0.6883
+  }
+}

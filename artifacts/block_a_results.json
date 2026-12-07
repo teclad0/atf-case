@@ -1,0 +1,36 @@
+{
+  "winner": "HistGB",
+  "tol": 0.01,
+  "best_cfg": {
+    "LR \u00b7 full": {
+      "C": "0.1"
+    },
+    "MLP": {
+      "hidden": "(16,)",
+      "alpha": "0.01"
+    },
+    "Decision Tree": {
+      "max_depth": "12"
+    },
+    "HistGB": {
+      "min_samples_leaf": "20",
+      "max_leaf_nodes": "15",
+      "max_depth": "None",
+      "learning_rate": "0.03",
+      "l2_regularization": "1"
+    },
+    "Random Forest": {
+      "n_estimators": "150",
+      "min_samples_leaf": "50",
+      "max_features": "0.6",
+      "max_depth": "14"
+    }
+  },
+  "val_pr_auc": {
+    "LR \u00b7 full": 0.5136233935774536,
+    "MLP": 0.6826295484988166,
+    "Decision Tree": 0.6504170596870715,
+    "HistGB": 0.6882813925964336,
+    "Random Forest": 0.6771137393423253
+  }
+}
